@@ -1,8 +1,43 @@
 {
+  "version": 2,
   "locale": "en",
-  "title": "The dead still answer here",
-  "paragraphs": [
-    "InterDead is an interface for contact with the unknown.",
-    "The prototype is open to people who want to take part and follow its development."
-  ]
+  "blocks": {
+    "brand": "InterDead — Messenger for the dead",
+    "title": "The dead still answer here",
+    "lead": "We are creating a messenger for interacting with the unknown through an interface rather than direct contact. This is a prototype — and that is precisely why you can become part of it. An indispensable panacea for mediums of all kinds and, perhaps, the only way to soothe the pain of loss by believing that life after death does, in fact, exist.",
+    "after": "Sometimes knowing that “They're here” is not enough.",
+    "count": "Count the fallen mediums with us.",
+    "typology": "Medium Typology",
+    "intro": "This specification summarizes the typology used to label mediums throughout the project.",
+    "type1": "Simulative Operator — Contact is reproduced as a practice or service without stable, confirmed interaction",
+    "type2": "Functional Intermediary — Contact is possible episodically and uncontrollably; the mechanism is only partially understood",
+    "type3": "Practicing Specialist — Contact is reproducible; the subject understands the risks and limitations, but does not always use a formalized instrument",
+    "type4": "Expositional Method — Publicity, demonstration, work for effect; often a team format",
+    "type5": "Unshielded Method — Regular practice without stable isolation and a correct exit",
+    "type6": "Sensory Method — Using a person as the environment’s primary sensor without a buffer",
+    "type7": "Non-systemic Method — One-off interventions without logging and subsequent control",
+    "cases": "Case files",
+    "stories": "Stories that should never have happened",
+    "case1": "Case 1. Expositional Team",
+    "summary1": "Some groups of mediums and researchers build their practice around demonstrating contact.",
+    "media1": "Simulative Operator · Expositional Method",
+    "body1": "Description:\nSome groups of mediums and researchers build their practice around demonstrating contact. The presence of a camera, an audience, or an external observer becomes not a side effect, but a key condition of what is happening.\n\nIn isolated spaces—old sanatoriums, closed houses, places with accumulated memory—this approach stops working. The environment does not enter into dialogue and does not support the scenario; instead, it begins to perceive the presence as unwanted interference.\n\nLoss of orientation and an abrupt interruption of perception in such cases occur not as punishment, but as a consequence of a configuration conflict: the team is flagged by the system as a redundant and unsafe element to be removed.\n\nConclusion:\nContact designed for an observer is dangerous without a neutral interface that can minimize presence and shift the interaction into background mode.",
+    "case2": "Case 2. Unshielded Practitioner",
+    "summary2": "Prolonged practice of contact with the anomalous without stable isolation leads to a gradual erosion of boundaries.",
+    "media2": "Practicing Specialist · Unshielded Method",
+    "body2": "Description:\nProlonged practice of contact with the anomalous without stable isolation leads to a gradual erosion of boundaries. Even experienced specialists who treat the Limit as a working environment eventually lose a clear distinction between entry and exit.\n\nEach individual contact may end correctly, but the cumulative effect accumulates. The absence of shielding and full recovery makes transitions irreversible and the state unstable.\n\nCritical outcomes in such cases are rarely sudden. More often, this is the result of prolonged exploitation without a protective perimeter, when the practitioner themself becomes part of the environment with which they continue to work.\n\nConclusion:\nRegular practice requires systemic shielding and a clearly defined exit—without them, even experience becomes a risk factor.",
+    "case3": "Case 3. Sensory Operator",
+    "summary3": "Some people have heightened sensitivity to anomalous fluctuations of the environment and are used as primary “sensors” of what is happening.",
+    "media3": "Functional Intermediary · Sensory Method",
+    "body3": "Description:\nSome people have heightened sensitivity to anomalous fluctuations of the environment and are used as primary “sensors” of what is happening. In such cases, contact is carried out not through an instrument or protocol, but directly—through a person.\n\nIn closed or overloaded spaces, the environment does not need dialogue and does not show intentions. It acts as constant pressure, and the sensory operator becomes the only reception point.\n\nThe outcome is not an aggressive clash, but displacement: the person gradually loses the ability to register what is happening and is excluded from the situation as an unstable element. After such incidents, gaps in data and unexplained blanks remain in observations.\n\nConclusion:\nA person must not be the interface. A buffer and a formalized protocol reduce the load and keep the subject outside direct impact.",
+    "case4": "Case 4. Non-systemic Intermediary",
+    "summary4": "Some specialists go through contact correctly and without immediate consequences.",
+    "media4": "Practicing Specialist · Non-systemic Method",
+    "body4": "(possible ideological fixation)\n\nDescription:\nSome specialists go through contact correctly and without immediate consequences. This creates a sense of closure and safety, especially when the practice rests on a strong personal interpretation of what is happening.\n\nHowever, the absence of system-level recording, logging, and follow-up control makes the effect delayed. The impact may masquerade as a natural deterioration of condition or a “normal” course of events.\n\nIn such cases, the specialist survives physically, but loses the ability to properly close the process: the intervention completes itself later, already outside the zone of observation and control.\n\nConclusion:\nEven correct contact requires recording and escort. Without a system, completion occurs when it can no longer be tracked.",
+    "faq": "Questions & Answers",
+    "q1": "Is this a link to specific people?",
+    "a1": "Yes, though not in the crude bookkeeping sense by which the living hope to pin labels upon the abyss. No deceased dissolves into the general noise; each becomes a persistent “knot”—a topological pleat of memory and will, outlined as sharply as an address on the rusted telegraph of night; and any call sent into that dusk will be intercepted by someone. The rule is thus: it is not the desired one who answers, but the coincident—the one whose frequency, perimeter, and residual geometry of pain most exactly overlay the shape of your request in that moment. Hence “specificity” appears in the result rather than being guaranteed by intention: the channel chooses its interlocutor as the tide chooses its shore.\n\nConclusion (practical, oddly enough): try more often. Vary the phase of address, record time and wording, keep a log of mismatches and brief “parasitic” replies; by accumulating iterations you tighten the contour of coincidence, and the likelihood of speaking with the very one you need grows not by the grace of luck but by the law of repetition.",
+    "q2": "What tariffs could exist on a mission like ours?",
+    "a2": "None. It stays free. We live on donations—support the mission if it eased the weight. Details coming soon."
+  }
 }

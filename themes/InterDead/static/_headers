@@ -5,3 +5,7 @@ https://*.interdead.pages.dev/*
   Access-Control-Allow-Origin: *
   Content-Type: application/json; charset=utf-8
   X-Content-Type-Options: nosniff
+  Content-Security-Policy: default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Resource-Policy: cross-origin
