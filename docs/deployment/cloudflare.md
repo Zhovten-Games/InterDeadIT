@@ -34,3 +34,26 @@ npx wrangler deploy --config wrangler.toml
 ## Runtime configuration
 
 The Hugo site provides API base URL defaults in `config/_default/config.toml`, which are selected at runtime in `themes/InterDead/layouts/partials/head.html` and exposed as `window.__INTERDEAD_CONFIG__`. This is how the frontend knows where the Worker lives per environment.
+
+## Pages canonical host and preview indexing
+
+The static `_headers` file uses an exact hostname for
+`interdead.pages.dev` and a named host placeholder for its preview aliases.
+Both request `X-Robots-Tag: noindex`; the public custom domain is excluded.
+Noindex is a crawler directive, not access control. Restrict preview access
+separately when the content requires it.
+
+Configure the canonical hostname redirect in Cloudflare **Bulk Redirects**
+at account scope, independently of Pages builds. Use the exact source host
+`interdead.pages.dev`, destination `https://interdead.zhovten.games`,
+status 308, preserve query string and path suffix, enable subpath matching,
+and leave **Include subdomains** disabled. This preserves independent preview
+aliases and avoids a redirect loop on the custom domain. Enable the rule only
+with an authorized operator decision; confirm the custom domain is active
+and test the root, a nested path with a query, and the custom domain. To roll
+back this host-level change, disable the separately identified Bulk Redirect
+rule. Do not add a catch-all path redirect to Pages `_redirects`.
+
+PDA responses are public static JSON under `/game/pda/`. Their scoped
+security and cross-origin headers remain independent of preview indexing.
+Verify the actual deployment on the public custom domain after release.

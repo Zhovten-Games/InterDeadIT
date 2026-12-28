@@ -72,3 +72,38 @@ describe('SEO policies for section-level exclusions', () => {
     },
   );
 });
+
+describe('Pages hostname policies', () => {
+  it('uses single-splat host rules and preserves the PDA rule', () => {
+    const headersPath = path.join('themes', 'InterDead', 'static', '_headers');
+    const headers = fs.readFileSync(headersPath, 'utf8');
+    const rules = headers.trim().split(/\r?\n\s*\r?\n/).map((block) => {
+      const [source, ...fields] = block.split(/\r?\n/);
+      assert.ok((source.match(/\*/g) || []).length <= 1, source);
+      return [source, fields.map((field) => field.trim())];
+    });
+    const policies = Object.fromEntries(rules);
+    assert.deepStrictEqual(policies['https://interdead.pages.dev/*'], ['X-Robots-Tag: noindex']);
+    assert.deepStrictEqual(policies['https://:version.interdead.pages.dev/*'], ['X-Robots-Tag: noindex']);
+    assert.ok(!Object.keys(policies).some((source) => source.includes('zhovten.games')));
+    assert.deepStrictEqual(policies['/game/pda/*'], [
+      'Access-Control-Allow-Origin: *',
+      'Content-Type: application/json; charset=utf-8',
+      'X-Content-Type-Options: nosniff',
+      "Content-Security-Policy: default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      'Referrer-Policy: no-referrer',
+      'Permissions-Policy: camera=(), microphone=(), geolocation=()',
+      'Cross-Origin-Resource-Policy: cross-origin',
+    ]);
+  });
+
+  it('keeps canonical host redirects out of the Pages path rules', () => {
+    const redirects = fs.readFileSync(path.join('themes', 'InterDead', 'static', '_redirects'), 'utf8');
+    for (const line of redirects.split(/\r?\n/).map((entry) => entry.trim())) {
+      if (!line || line.startsWith('#')) continue;
+      const [source, destination] = line.split(/\s+/);
+      assert.ok(source.startsWith('/') && !source.startsWith('//'), source);
+      assert.ok(!(source === '/*' && /^https:\/\/interdead\.zhovten\.games(?:\/|$)/.test(destination)));
+    }
+  });
+});

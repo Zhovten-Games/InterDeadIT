@@ -1,1 +1,2 @@
-https://interdead.pages.dev/*  https://interdead.zhovten.games/:splat  308
+# Host-level canonical redirects are configured in Cloudflare Bulk Redirects.
+# Pages _redirects accepts paths as sources; do not redirect /* to the public host.
